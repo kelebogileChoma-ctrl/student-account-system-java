@@ -1,0 +1,7 @@
+*.class
+out/
+full_time.txt
+part_time.txt
+.idea/
+.vscode/
+*.iml
